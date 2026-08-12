@@ -1,0 +1,49 @@
+# ---------------------------------------------------------------
+# Line endings
+# ---------------------------------------------------------------
+* text=auto
+
+# ---------------------------------------------------------------
+# Unity YAML assets
+#
+# Marked as text so GitHub renders meaningful diffs, and routed through
+# Unity's SmartMerge (UnityYAMLMerge) when a merge conflict occurs.
+# Enable locally with:
+#   git config merge.unityyamlmerge.driver \
+#     '"<UnityInstallPath>/Editor/Data/Tools/UnityYAMLMerge.exe" merge -p %O %B %A %A'
+# ---------------------------------------------------------------
+*.unity           text merge=unityyamlmerge eol=lf
+*.prefab          text merge=unityyamlmerge eol=lf
+*.asset           text merge=unityyamlmerge eol=lf
+*.mat             text merge=unityyamlmerge eol=lf
+*.anim            text merge=unityyamlmerge eol=lf
+*.controller      text merge=unityyamlmerge eol=lf
+*.physicMaterial  text merge=unityyamlmerge eol=lf
+*.meta            text eol=lf
+*.cs              text diff=csharp eol=lf
+*.shader          text eol=lf
+*.inputactions    text eol=lf
+
+# ---------------------------------------------------------------
+# Binary assets
+#
+# NOT tracked via Git LFS: the whole Assets/ folder is under 10 MB, and
+# LFS pointer files break the clone for anyone without git-lfs installed.
+# If the art budget grows past a few hundred MB, migrate with:
+#   git lfs migrate import --include="*.fbx,*.png,*.tga,*.psd,*.wav"
+# ---------------------------------------------------------------
+*.fbx    binary
+*.FBX    binary
+*.blend  binary
+*.obj    binary
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.tga    binary
+*.psd    binary
+*.tif    binary
+*.wav    binary
+*.mp3    binary
+*.ogg    binary
+*.ttf    binary
+*.otf    binary
