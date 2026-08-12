@@ -14,7 +14,13 @@ Cinemachine follow camera tuned specifically for a constantly-rotating character
 
 ## Demo
 
-<!-- DEMO_VIDEO -->
+![Gameplay](docs/demo.gif)
+
+*Movement and character facing are fully decoupled — the character strafes in any
+direction while the upper body and weapon stay locked to the mouse cursor.*
+
+▶️ **[Full clip (20s, 1280p)](docs/demo.mp4)** — weapon switching across all five
+weapons, walk/run transitions, and the damped camera follow.
 
 ---
 
@@ -74,7 +80,7 @@ Main Camera ──[CinemachineBrain]──┐ driven by
                                   ▼
 CM Follow Camera
 ├─ CinemachineCamera   Follow = Player, LookAt = none (fixed angle, no aim component)
-└─ CinemachineFollow   FollowOffset  = (0, 6.591, -1.416)
+└─ CinemachineFollow   FollowOffset  = (0, 4.198, -0.902)
                        BindingMode   = WorldSpace
                        PositionDamping = (0.5, 0.5, 0.5)
 ```
